@@ -147,3 +147,8 @@ Thumbs.db
 # Project
 .env.local
 *.bak
+
+# Every .env file stays out of git. The example file is fine to share.
+.env
+.env.*
+!.env.example
